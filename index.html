@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101d25">
+    <meta name="description" content="The portfolio of Juster M. Cocamas, an aspiring web developer.">
+    <title>Juster Cocamas — Computer Science Stundent</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="#home" class="logo">JC<span>.</span></a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact" class="nav-contact">Let's talk <span>↗</span></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home" aria-label="Introduction">
+            <div class="hero-backdrop" aria-hidden="true">
+                <div class="hero-slide active" style="background-image:url('https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=1800')"></div>
+                <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1800')"></div>
+                <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1800')"></div>
+            </div>
+            <div class="hero-shade"></div>
+            <div class="hero-inner">
+                <div class="hero-copy">
+                    <p class="eyebrow"><span class="status-dot"></span> Computer Science Student</p>
+                    <h1>Hi, I'm <span>Juster</span><br> Cocamas<span class="period">.</span></h1>
+                    <p class="hero-lede">I turn ideas into clean, thoughtful experiences on the web.</p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="button button-primary">Explore my work <span>↗</span></a>
+                        <a href="#contact" class="button button-quiet">Get in touch</a>
+                    </div>
+                </div>
+                <div class="profile-card">
+                    <div class="profile-image-wrap">
+                        <img class="profile-image" src="images/image.jpg" alt="Portrait of Juster M. Cocamas">
+                    </div>
+                    <div class="profile-caption"><span>BASED IN THE PHILIPPINES</span><span class="caption-mark">✳</span></div>
+                </div>
+            </div>
+            <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 — 03</span></div>
+            <button class="carousel-control carousel-prev" id="previousImage" aria-label="Previous background">←</button>
+            <button class="carousel-control carousel-next" id="nextImage" aria-label="Next background">→</button>
+            <div class="carousel-dots" aria-label="Choose background">
+                <button class="carousel-dot active" aria-label="Show background 1" aria-pressed="true"></button>
+                <button class="carousel-dot" aria-label="Show background 2" aria-pressed="false"></button>
+                <button class="carousel-dot" aria-label="Show background 3" aria-pressed="false"></button>
+            </div>
+        </section>
+
+        <section class="section about-section" id="about">
+            <div class="section-kicker">A LITTLE ABOUT ME <span>✳</span></div>
+            <div class="about-grid">
+                <h2>Curious by nature.<br><span>Creative by code.</span></h2>
+                <div class="about-copy">
+                    <p>I'm Juster M. Cocamas, an aspiring web developer who enjoys bringing ideas to life on the screen. I like making websites that feel clear, useful, and good to explore.</p>
+                    <p>I'm learning with every project and building a strong foundation in front-end development.</p>
+                    <a href="#contact" class="text-link">A project in mind? Say hello <span>↗</span></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section skills-section" id="skills">
+            <div class="section-kicker">WHAT I'M LEARNING <span>✳</span></div>
+            <div class="section-heading-row"><h2>My toolkit</h2><p>Small steps, steady progress.</p></div>
+            <div class="skills-list">
+                <div class="skill-row"><div class="skill-label"><span class="skill-number">01</span><h3>HTML</h3><span class="skill-note">Page structure</span></div><div class="skill-meter" role="progressbar" aria-label="HTML learning progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="75"><span style="--progress:75%"></span></div><span class="skill-value">75%</span></div>
+                <div class="skill-row"><div class="skill-label"><span class="skill-number">02</span><h3>CSS</h3><span class="skill-note">Style &amp; layout</span></div><div class="skill-meter" role="progressbar" aria-label="CSS learning progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="65"><span style="--progress:65%"></span></div><span class="skill-value">65%</span></div>
+                <div class="skill-row"><div class="skill-label"><span class="skill-number">03</span><h3>JavaScript</h3><span class="skill-note">Interaction</span></div><div class="skill-meter" role="progressbar" aria-label="JavaScript learning progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="45"><span style="--progress:45%"></span></div><span class="skill-value">45%</span></div>
+                <div class="skill-row"><div class="skill-label"><span class="skill-number">04</span><h3>Responsive design</h3><span class="skill-note">Every screen</span></div><div class="skill-meter" role="progressbar" aria-label="Responsive design learning progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="60"><span style="--progress:60%"></span></div><span class="skill-value">60%</span></div>
+            </div>
+            <p class="skills-footnote">Progress reflects my current learning journey.</p>
+        </section>
+
+        <section class="section projects-section" id="projects">
+            <div class="section-kicker">A FEW THINGS I'VE MADE <span>✳</span></div>
+            <div class="section-heading-row"><h2>Selected work</h2><p>Practice projects and ideas in progress.</p></div>
+            <div class="projects-grid">
+                <article class="project-card project-large"><img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=1200" alt="Colorful portfolio website displayed on a screen" loading="lazy"><div class="project-meta"><div><span class="project-type">01 / WEB DEVELOPMENT</span><h3>Personal portfolio</h3></div><span class="project-arrow">↗</span></div></article>
+                <article class="project-card"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1000" alt="Laptop showing a web development workspace" loading="lazy"><div class="project-meta"><div><span class="project-type">02 / WEB DESIGN</span><h3>Landing page</h3></div><span class="project-arrow">↗</span></div></article>
+                <article class="project-card"><img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1000" alt="Creative team collaborating around a table" loading="lazy"><div class="project-meta"><div><span class="project-type">03 / CONCEPT</span><h3>Creative web concept</h3></div><span class="project-arrow">↗</span></div></article>
+            </div>
+        </section>
+
+        <section class="contact-section" id="contact">
+            <div class="section-kicker">HAVE A GOOD ONE? <span>✳</span></div>
+            <div class="contact-inner"><h2>Let's make<br>something <span>matter.</span></h2><p class="contact-intro">Have a question or a project idea? Send me a note.</p></div>
+            <form class="contact-form" id="contactForm">
+                <label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Name" required>
+                <label for="email">Your email</label><input id="email" name="email" type="email" placeholder="Email address" required>
+                <label for="message">Your message</label><textarea id="message" name="message" rows="4" placeholder="What would you like to make?" required></textarea>
+                <button class="button button-primary" type="submit">Send message <span>↗</span></button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer"><a href="#home" class="logo">JC<span>.</span></a><p>© 2026 Juster M. Cocamas</p><a href="#home" class="back-top">Back to top ↑</a></footer>
+    <script src="script.js"></script>
+</body>
+</html>
